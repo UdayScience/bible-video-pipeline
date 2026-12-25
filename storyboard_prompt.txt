@@ -1,0 +1,18 @@
+Convert the following public-domain Bible chapter into a valid JSON storyboard.
+Output ONLY raw valid JSON (no markdown code fences, no intro or commentary).
+Split the chapter into 12 to 18 beats of roughly 1-3 verses each.
+Keep character clothing and appearance consistent with earlier chapters of this book.
+
+Use this exact schema:
+{
+  "chapter": "Book Chapter",
+  "translation": "World English Bible (Public Domain)",
+  "style_prefix": "Warm historical oil painting in the style of classical biblical cinema, golden hour ancient Near Eastern light, authentic Bronze Age woven linen robes, weathered stone hills and dusty trails, expressive painterly brushstrokes, cinematic 16:9 widescreen composition, no text, no watermarks, no modern objects.",
+  "scenes": [
+    {
+      "verse_ref": "Book Ch:V-V",
+      "narration": "Exact verbatim public-domain scripture text for this beat.",
+      "image_prompt": "Specific, period-accurate visual description of the setting, people, clothing, lighting, and emotion for this beat."
+    }
+  ]
+}
